@@ -1,0 +1,11 @@
+C:\Users\gauta\Documents\polyglot-sms-service\sms-sender\src\main\java\com\sms\sender\dto\SmsRequest.java
+C:\Users\gauta\Documents\polyglot-sms-service\sms-sender\src\main\java\com\sms\sender\dto\SmsEvent.java
+C:\Users\gauta\Documents\polyglot-sms-service\sms-sender\src\main\java\com\sms\sender\service\SmsServiceImpl.java
+C:\Users\gauta\Documents\polyglot-sms-service\sms-sender\src\main\java\com\sms\sender\exception\SmsException.java
+C:\Users\gauta\Documents\polyglot-sms-service\sms-sender\src\main\java\com\sms\sender\service\SmsService.java
+C:\Users\gauta\Documents\polyglot-sms-service\sms-sender\src\main\java\com\sms\sender\SmsSenderApplication.java
+C:\Users\gauta\Documents\polyglot-sms-service\sms-sender\src\main\java\com\sms\sender\config\KafkaProducerConfig.java
+C:\Users\gauta\Documents\polyglot-sms-service\sms-sender\src\main\java\com\sms\sender\config\RedisConfig.java
+C:\Users\gauta\Documents\polyglot-sms-service\sms-sender\src\main\java\com\sms\sender\dto\SmsResponse.java
+C:\Users\gauta\Documents\polyglot-sms-service\sms-sender\src\main\java\com\sms\sender\exception\UserBlockedException.java
+C:\Users\gauta\Documents\polyglot-sms-service\sms-sender\src\main\java\com\sms\sender\controller\SmsController.java
